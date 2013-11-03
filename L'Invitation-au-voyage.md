@@ -5,8 +5,7 @@ D’aller là-bas vivre ensemble&nbsp;!
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aimer et mourir  
 Au pays qui te ressemble&nbsp;!  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Les soleils mouillés  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De ces ciels brouillés
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De ces ciels brouillés  
 Pour mon esprit ont les charmes  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Si mystérieux  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De tes traîtres yeux,  
@@ -36,8 +35,7 @@ Luxe, calme et volupté.
 Dont l’humeur est vagabonde&nbsp;;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C’est pour assouvir  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ton moindre désir  
-Qu’ils viennent du bout du monde.
-
+Qu’ils viennent du bout du monde.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;—&nbsp;Les soleils couchants  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Revêtent les champs,  
 Les canaux, la ville entière,  
