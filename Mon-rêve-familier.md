@@ -8,7 +8,7 @@ Pour elle seule, hélas ! cesse d'être un problème
 Pour elle seule, et les moiteurs de mon front blême,  
 Elle seule les sait rafraîchir, en pleurant.  
 
-Est-elle brune, blonde ou rousse ? –-- Je l'ignore.  
+Est-elle brune, blonde ou rousse ? – Je l'ignore.  
 Son nom ? Je me souviens qu'il est doux et sonore  
 Comme ceux des aimés que la Vie exila.  
 
