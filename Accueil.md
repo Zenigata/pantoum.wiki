@@ -1,3 +1,3 @@
 Construction de ma tradition orale.
 
-[Memorizer](memorizer.me)
+[Memorizer](http://memorizer.me)
