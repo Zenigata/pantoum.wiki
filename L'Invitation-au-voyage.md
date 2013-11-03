@@ -47,4 +47,4 @@ Là, tout n’est qu’ordre et beauté,
 Luxe, calme et volupté.
 
 ***
-Charles BAUDELAIRE, Les Fleurs du mal (1857)
+Charles BAUDELAIRE, _Les Fleurs du mal_ (1857)
