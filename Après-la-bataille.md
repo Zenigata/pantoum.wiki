@@ -10,7 +10,7 @@ Râlant, brisé, livide, et mort plus qu'à moitié.
 Et qui disait&nbsp;: «&nbsp;À boire&nbsp;! à boire par pitié&nbsp;!&nbsp;»  
 Mon père, ému, tendit à son housard fidèle  
 Une gourde de rhum qui pendait à sa selle,  
-Et dit: «&nbsp;Tiens, donne à boire à ce pauvre blessé.&nbsp;»  
+Et dit&nbsp;: «&nbsp;Tiens, donne à boire à ce pauvre blessé.&nbsp;»  
 Tout à coup, au moment où le housard baissé  
 Se penchait vers lui, l'homme, une espèce de maure,  
 Saisit un pistolet qu'il étreignait encore,  
