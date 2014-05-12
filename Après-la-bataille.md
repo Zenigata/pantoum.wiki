@@ -7,7 +7,7 @@ Il lui sembla dans l'ombre entendre un faible bruit.
 C'était un Espagnol de l'armée en déroute  
 Qui se traînait sanglant sur le bord de la route,  
 Râlant, brisé, livide, et mort plus qu'à moitié.  
-Et qui disait: «&nbsp;A boire! à boire par pitié&nbsp;!&nbsp;»  
+Et qui disait: «&nbsp;À boire&nbsp;! à boire par pitié&nbsp;!&nbsp;»  
 Mon père, ému, tendit à son housard fidèle  
 Une gourde de rhum qui pendait à sa selle,  
 Et dit: «&nbsp;Tiens, donne à boire à ce pauvre blessé.&nbsp;»  
