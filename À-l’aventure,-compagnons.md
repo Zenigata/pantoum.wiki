@@ -50,4 +50,4 @@ _J'aurais mieux fait de rester chez moi_
 _À faire des chaises en bois !_
 
 ***
-Pen Of Chaos (John Lang), _Le Donjon de Naheulbeuk_ (2004)
+Pen Of Chaos (John LANG), _Le Donjon de Naheulbeuk_ (2004)
