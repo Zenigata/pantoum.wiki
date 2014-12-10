@@ -54,4 +54,4 @@ Je me les sers moi-même, avec assez de verve,
 Mais je ne permets pas qu'un autre me les serve.
 
 ***
-Edmond Rostand, _Cyrano de Bergerac acte I scène 4_ (1897)
+Edmond ROSTAND, _Cyrano de Bergerac acte I scène 4_ (1897)
