@@ -20,4 +20,4 @@ C’est l’arme des bourrins qui savent être subtils
 Ne partez pas à l’aventure sans votre épée Durandil
 
 ***
-Pen Of Chaos (John Lang), _Le Donjon de Naheulbeuk_ (2006)
+Pen Of Chaos (John LANG), _Le Donjon de Naheulbeuk_ (2006)
