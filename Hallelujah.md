@@ -42,4 +42,4 @@ It's a cold and it's a broken hallelujah
 Hallelujah, hallelujah, hallelujah, hallelujah…
 
 ***
-Leonard Cohen, _Various Positions_ (1984), reprise par John Cale
+Leonard COHEN, _Various Positions_ (1984) – reprise par John CALE
