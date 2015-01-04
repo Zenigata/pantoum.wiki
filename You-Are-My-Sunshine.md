@@ -23,7 +23,7 @@ If you will only say the same
 But if you leave me to love another  
 But you'll regret it all some day
 
-_Chorus_
+_Chorus_  
 Please don't take my sunshine away
 
 ***
