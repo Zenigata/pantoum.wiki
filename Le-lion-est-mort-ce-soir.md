@@ -2,7 +2,7 @@ wiiiihihihi oh wimbo wé (×2)
 
 Dans la jungle, terrible jungle  
 Le lion est mort ce soir  
-Et les hommes tranquille s'endorment  
+Et les hommes, tranquilles, s'endorment  
 Le lion est mort ce soir
 
 wiiiihihihi oh wimbo wé (×2)
