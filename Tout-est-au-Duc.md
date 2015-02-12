@@ -85,4 +85,4 @@ Il faudra bien qu'on lui fauche sa perruque
 Et nous boufferons les poils du Duc.&nbsp;»
 
 ***
-Leonard COHEN, _Various Positions_ (1984) – reprise par John CALE
+Charles TRENET (1936)
