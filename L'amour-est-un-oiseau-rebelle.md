@@ -4,11 +4,11 @@ Et c'est bien en vain qu'on l'appelle
 S'il lui convient de refuser
 
 Rien n'y fait, menace ou prière  
-L'un parle bien l'autre se tait  
+L'un parle bien, l'autre se tait  
 Et c'est l'autre que je préfère  
-Il n'a rien dit mais il me plaît
+Il n'a rien dit, mais il me plaît
 
-L'amour (x4)
+L'amour (× 4)
 
 _L'amour est enfant de bohème_  
 _Il n'a jamais, jamais, connu de loi_  
@@ -38,7 +38,7 @@ Il vient, s'en va, puis il revient
 Tu crois le tenir, il t'évite  
 Tu crois l'éviter, il te tient
 
-L'amour (x4) 
+L'amour (× 4) 
 
 _L'amour est enfant de bohème_  
 _Il n'a jamais, jamais, connu de loi_  
