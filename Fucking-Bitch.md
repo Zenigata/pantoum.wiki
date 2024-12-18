@@ -24,7 +24,7 @@ And so what I believe is that having a daughter does not make a man decent. Havi
 
 Lastly, what I want to express to Mr. Yoho is gratitude. I want to thank him for showing the world that you can be a powerful man and accost women. You can have daughters and accost women without remorse. You can be married and accost women. You can take photos and project an image to the world of being a family man and accost women without remorse and with a sense of impunity. It happens every day in this country. It happened here on the steps of our nation's Capitol. It happens when individuals who hold the highest office in this land admit — admit — to hurting women and using this language against all of us.
 
-But once again, I thank my colleagues for joining us today. I will reserve the hour of my time and I will yield to my colleague, Rep. Jayapal of Washington. Thank you."
+But once again, I thank my colleagues for joining us today. I will reserve the hour of my time and I will yield to my colleague, Rep. Jayapal of Washington. Thank you.
 
 ***
 Alexandria Ocasio-Cortez (23 juillet 2020)
