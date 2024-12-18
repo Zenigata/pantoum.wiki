@@ -1,4 +1,4 @@
-Thank you, Madam Speaker. And I would also like to thank many of my colleagues for the opportunity to not only speak today but for the many members from both sides of the aisle who have reached out to me for support following the incident this week.
+Thank you, Madam Speaker. And I would also like to thank many of my colleagues for the opportunity to not only speak today but for the many members from both sides of the aisle who have reached out to me for support following the incident earlier this week.
 
 About two days ago, I was walking up the steps of the Capitol when Representative Yoho suddenly turned a corner, and he was accompanied by Representative Roger Williams, and accosted me on the steps right here in front of our nation's Capitol. I was minding my own business, walking up the steps, and Rep. Yoho put his finger in my face: he called me 'disgusting,' he called me 'crazy,' he called me 'out of my mind,' and he called me 'dangerous.' And then he took a few more steps, and after I had recognized his comments as rude, he walked away and said 'I'm rude? You're calling me rude?'
 
